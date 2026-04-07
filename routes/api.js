@@ -40,7 +40,7 @@ module.exports = function (app) {
   //TODO: compare 2 stocks (finished)
   //TODO: continue on line 88
 
-  app.use(helmet.contentSecurityPolicy({ directives: { defaultSrc: ["'self'"], scriptSrc: ["'self'"], styleSrc: ["'self'"] }}));
+  
 
   app.route('/api/stock-prices')
     .get(async function (req, res, next){
